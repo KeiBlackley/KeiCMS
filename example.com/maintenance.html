@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <meta name="color-scheme" content="dark">
+
+    <title>Website is Under Maintenance</title>
+    
+    <style>
+        .example-site {
+            min-height: 100vh;
+            background: #f5f7f7;
+            color: #122a3a;
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+            text-align: left;
+        }
+        .example-site *, .example-site *::before, .example-site *::after { box-sizing: border-box; }
+        .example-site a { color: inherit; }
+        .example-site a:focus-visible { outline: 3px solid #1979a3; outline-offset: 4px; }
+        .example-wrap { width: min(100% - 3rem, 70rem); margin: 0 auto; }
+        .example-site .example-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1.5rem;
+            padding: 1.5rem 0;
+            border-bottom: 1px solid #c9d5d9;
+        }
+        .example-brand { font-size: 1.05rem; font-weight: 700; text-decoration: none; }
+        .example-nav { display: flex; flex-wrap: wrap; gap: 1.5rem; }
+        .example-nav a { font-size: .9rem; font-weight: 700; text-decoration: none; }
+        .example-nav a:hover { text-decoration: underline; text-underline-offset: .25em; }
+        .example-site .example-main { padding: 0; }
+        .example-label {
+            margin: 0 0 1.25rem;
+            color: #003366;
+            font-size: .75rem;
+            font-weight: 700;
+            letter-spacing: .1em;
+            text-transform: uppercase;
+        }
+        .example-site .example-button {
+            display: inline-block;
+            margin-top: 2rem;
+            padding: .85rem 1.2rem;
+            background: #003366;
+            color: white;
+            font-weight: 700;
+            text-decoration: none;
+        }
+        .example-button:hover { background: #165781; }
+        .example-footer { padding: 1.5rem 0; border-top: 1px solid #c9d5d9; color: #4a626f; font-size: .9rem; }
+        .example-footer p { margin: 0; }
+        @media (max-width: 40rem) {
+            .example-site .example-header { align-items: flex-start; flex-direction: column; }
+        }
+
+        .example-hero {
+            display: grid;
+            grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr);
+            align-items: center;
+            gap: 3rem;
+            padding: clamp(4rem, 9vw, 8rem) 0;
+        }
+        .example-hero h1 {
+            max-width: 10ch;
+            margin: 0 0 1.5rem;
+            font-size: clamp(3rem, 7vw, 6rem);
+            letter-spacing: -.06em;
+            line-height: 1;
+        }
+        .example-hero h1 span { color: #003366; }
+        .example-intro { max-width: 34rem; margin: 0; color: #4a626f; font-size: 1.15rem; }
+        .example-art {
+            display: grid;
+            min-height: 18rem;
+            place-items: center;
+            background: #003366;
+            color: #f5f7f7;
+        }
+        .example-art span { font-size: clamp(4rem, 10vw, 8rem); font-weight: 700; letter-spacing: -.08em; }
+        @media (max-width: 40rem) {
+            .example-hero { grid-template-columns: 1fr; gap: 2rem; }
+            .example-art { min-height: 14rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="example-site">
+        <div class="example-wrap">
+            <header class="example-header">
+                <a class="example-brand" href="/">Your website</a>
+                <nav class="example-nav" aria-label="Main navigation">
+                    <a href="/" aria-current="page">Home</a>
+                </nav>
+            </header>
+
+            <main class="example-main" id="main">
+                <section class="example-hero" aria-labelledby="welcome-title">
+                    <div>
+                        <p class="example-label">In Development</p>
+                        <h1 id="welcome-title">Under <span>Maintenance.</span></h1>
+                        <p class="example-intro">Our website is currently undergoing maintenance. <br/>Please check back later.</p>
+                        <a class="example-button" href="/">Try again</a>
+                    </div>
+                    <div class="example-art" aria-hidden="true"><span>&lt;/&gt;</span></div>
+                </section>
+            </main>
+
+            <footer class="example-footer">
+                <p>Your website &middot; Powered by KeiCMS</p>
+            </footer>
+        </div>
+    </div>
+</body>
+</html>

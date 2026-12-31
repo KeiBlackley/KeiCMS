@@ -1,0 +1,6 @@
+/keicms/
+vendor/
+.env
+.env.*
+!.env.example
+*.log

@@ -1,0 +1,21 @@
+RewriteEngine on
+
+Options -Indexes
+
+ErrorDocument 404 /404
+ErrorDocument 403 /404
+
+RewriteBase /
+RewriteRule ^favicon\.ico$ assets/images/favicon.ico [L]
+RewriteRule ^apple-touch-icon\.png$ assets/images/apple-touch-icon.png [L]
+RewriteCond %{HTTP_HOST} !^EXAMPLE\.com(?::[0-9]+)?$ [NC]
+RewriteRule ^robots\.txt$ robots-private.txt [L]
+RewriteRule "(^|/)\.(?!well-known(?:/|$))" - [F,L]
+RewriteRule ^[^/]+/(?:app|html)(?:/|$) - [F,NC,L]
+RewriteRule ^api/endpoint(?:/|$) - [F,NC,L]
+RewriteCond  %{REQUEST_FILENAME} !-f
+RewriteCond  %{REQUEST_FILENAME} !-d
+RewriteRule ^api/(.+)$ api/index.php?page=$1 [QSA,L]
+RewriteCond  %{REQUEST_FILENAME} !-f
+RewriteCond  %{REQUEST_FILENAME} !-d
+RewriteRule  ^(.*)$ index.php?page=$1 [QSA,L]

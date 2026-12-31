@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /subdomain
+
+Sitemap: https://EXAMPLE.com/sitemap.xml

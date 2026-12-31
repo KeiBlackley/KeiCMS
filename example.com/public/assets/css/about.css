@@ -1,0 +1,22 @@
+.about-hero { max-width: 48rem; padding: clamp(4rem, 9vw, 8rem) 0; }
+.about-hero h1 {
+    max-width: 12ch;
+    margin: 0 0 1.5rem;
+    font-size: clamp(3rem, 7vw, 6rem);
+    letter-spacing: -.06em;
+    line-height: 1;
+}
+.about-hero h1 span { color: #003366; }
+.about-intro { max-width: 38rem; margin: 0; color: #4a626f; font-size: 1.15rem; }
+.about-details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 3rem;
+    padding: 3rem 0 4rem;
+    border-top: 1px solid #c9d5d9;
+}
+.about-details h2 { margin: 0 0 1rem; font-size: 1.5rem; letter-spacing: -.04em; }
+.about-details p { max-width: 30rem; margin: 0; color: #4a626f; }
+@media (max-width: 40rem) {
+    .about-details { grid-template-columns: 1fr; gap: 2rem; }
+}

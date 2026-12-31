@@ -1,0 +1,31 @@
+.example-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr);
+    align-items: center;
+    gap: 3rem;
+    padding: clamp(4rem, 9vw, 8rem) 0;
+}
+.example-hero h1 {
+    max-width: 10ch;
+    margin: 0 0 1.5rem;
+    font-size: clamp(3rem, 7vw, 6rem);
+    letter-spacing: -.06em;
+    line-height: 1;
+}
+.example-hero h1 span { color: #003366; }
+.example-intro { max-width: 34rem; margin: 0; color: #4a626f; font-size: 1.15rem; }
+.example-art {
+    display: grid;
+    min-height: 18rem;
+    place-items: center;
+    background: #003366;
+    color: #f5f7f7;
+}
+.example-art span { font-size: clamp(4rem, 10vw, 8rem); font-weight: 700; letter-spacing: -.08em; }
+.example-about { padding: 3rem 0 4rem; border-top: 1px solid #c9d5d9; }
+.example-about h2 { margin: 0 0 1rem; font-size: 2rem; letter-spacing: -.04em; }
+.example-about p:last-child { max-width: 38rem; margin: 0; color: #4a626f; }
+@media (max-width: 40rem) {
+    .example-hero { grid-template-columns: 1fr; gap: 2rem; }
+    .example-art { min-height: 14rem; }
+}
